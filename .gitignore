@@ -1,0 +1,13 @@
+cat << 'EOF' > .gitignore
+.venv/
+venv/
+agente-ventas-mcp/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+data/*.db
+exports/*
+!data/.gitkeep
+!exports/.gitkeep
+EOF
